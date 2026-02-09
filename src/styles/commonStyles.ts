@@ -73,15 +73,16 @@ export const HomeScreenStyle = StyleSheet.create({
   },
 
   taskCard: {
-    backgroundColor: COLORS.card,
-    padding: 18,
-    borderRadius: 16,
-    marginBottom: 15,
-    shadowColor: "#000",
-    shadowOpacity: 0.08,
-    shadowRadius: 6,
-    elevation: 4,
-  },
+  backgroundColor: "#fff",
+  padding: 20,
+  borderRadius: 20,
+  marginBottom: 20,
+  shadowColor: "#000",
+  shadowOpacity: 0.06,
+  shadowRadius: 10,
+  elevation: 5,
+},
+
 
   taskTitle: {
     fontSize: 18,
@@ -134,4 +135,40 @@ export const HomeScreenStyle = StyleSheet.create({
     fontWeight: "bold",
     fontSize: 16,
   },
+  section: {
+  marginTop: 20,
+},
+
+chipContainer: {
+  flexDirection: "row",
+  flexWrap: "wrap",
+  gap: 10,
+  marginTop: 10,
+},
+
+chip: {
+  paddingHorizontal: 14,
+  paddingVertical: 8,
+  borderRadius: 20,
+  backgroundColor: "#E5E7EB",
+},
+
+chipActive: {
+  backgroundColor: "#4F46E5",
+},
+
+chipText: {
+  fontSize: 13,
+  fontWeight: "500",
+},
+
+chipTextActive: {
+  color: "#fff",
+},
+
+taskMeta: {
+  marginTop: 6,
+  color: "#6B7280",
+},
+
 });
